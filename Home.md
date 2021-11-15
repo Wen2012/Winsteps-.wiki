@@ -1,5 +1,5 @@
-W I N S T E P S®
-M I N I S T E P
+WINSTEPS®
+MINISTEP
 用户手册
 Rasch-模型 
 计算机程序
